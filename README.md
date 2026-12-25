@@ -50,6 +50,8 @@ Tools: `nosroute_route`, `nosroute_template`, `nosroute_markets` (JSON-RPC 2.0 o
 
 ## Web demo
 
+Live: **https://nosroute.vercel.app** · Repo: https://github.com/agungvg/nosroute · Video: `video/nosroute-demo.mp4` (110s)
+
 `web/index.html` is a single-file interactive demo (mobile-first): sliders for VRAM/runtime/budget, profile switcher, ranked table, copyable job definition. It tries a live fetch of `api.nosana.com/markets` and falls back to the bundled snapshot, labelling the source either way.
 
 ## Tests

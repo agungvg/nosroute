@@ -21,7 +21,7 @@ Interfaces: Python library, CLI, MCP server for agents, single-file web demo. 24
 
 ## Traction / evidence so far
 - Built and tested against the live public API (snapshot + live mode; see EVIDENCE.md for worked examples: 16 GB/60 min cheapest route $0.144 vs $0.479 median eligible).
-- Public repo, live web demo, demo video. No live job posted yet — stated plainly; that is milestone 1 and needs credits/wallet.
+- Public repo (github.com/agungvg/nosroute), live web demo (nosroute.vercel.app), 110s demo video in repo. No live job posted yet — stated plainly; that is milestone 1 and needs credits/wallet.
 
 ## Roadmap (grant milestones, $15,000 ask)
 1. **Live posting loop** — post/extend/stop via @nosana/kit with user-owned wallet/credits, job status + endpoint retrieval, first 100 routed jobs / GPU-hour report. ($5,000)

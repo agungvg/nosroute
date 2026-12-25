@@ -10,7 +10,9 @@
 - Name: Agung Premana (Lyso)
 - GitHub: https://github.com/agungvg
 - Project: NosRoute — GPU job router & cost optimizer for Nosana
-- Repo / demo / video: see README (public repo, live web demo, ~2 min video)
+- Repo: https://github.com/agungvg/nosroute
+- Demo: https://nosroute.vercel.app
+- Video: video/nosroute-demo.mp4 in repo (110 seconds)
 
 ## Project overview
 NosRoute is an open-source routing layer between a workload and Nosana's GPU
