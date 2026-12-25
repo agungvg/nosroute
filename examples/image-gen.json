@@ -1,0 +1,33 @@
+{
+  "version": "0.1",
+  "type": "container",
+  "meta": {
+    "trigger": "cli",
+    "system_requirements": {
+      "required_vram": 24
+    }
+  },
+  "ops": [
+    {
+      "id": "image-gen",
+      "type": "container/run",
+      "args": {
+        "image": "docker.io/nosana/comfyui:latest",
+        "gpu": true,
+        "expose": 7860,
+        "shm_size": "8g",
+        "env": {
+          "MODEL_ID": "stabilityai/stable-diffusion-xl-base-1.0"
+        },
+        "cmd": [
+          "python",
+          "main.py",
+          "--listen",
+          "0.0.0.0",
+          "--port",
+          "7860"
+        ]
+      }
+    }
+  ]
+}

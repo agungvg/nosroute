@@ -1,0 +1,27 @@
+{
+  "version": "0.1",
+  "type": "container",
+  "meta": {
+    "trigger": "cli",
+    "system_requirements": {
+      "required_vram": 24
+    }
+  },
+  "ops": [
+    {
+      "id": "embeddings",
+      "type": "container/run",
+      "args": {
+        "image": "ghcr.io/huggingface/text-embeddings-inference:latest",
+        "gpu": true,
+        "expose": 8080,
+        "cmd": [
+          "--model-id",
+          "BAAI/bge-m3",
+          "--port",
+          "8080"
+        ]
+      }
+    }
+  ]
+}

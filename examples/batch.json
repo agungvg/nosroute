@@ -1,0 +1,29 @@
+{
+  "version": "0.1",
+  "type": "container",
+  "meta": {
+    "trigger": "cli",
+    "system_requirements": {
+      "required_vram": 24
+    }
+  },
+  "ops": [
+    {
+      "id": "batch",
+      "type": "container/run",
+      "args": {
+        "image": "docker.io/pytorch/pytorch:latest",
+        "gpu": true,
+        "shm_size": "8g",
+        "env": {
+          "MODEL_ID": "BAAI/bge-m3"
+        },
+        "cmd": [
+          "python",
+          "-c",
+          "import torch; print(torch.cuda.get_device_name(0))"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nosroute"
+version = "0.1.0"
+description = "Deterministic GPU job router and cost optimizer for the Nosana network (CLI + MCP, read-only planner)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Agung Premana (Lyso)", email = "agungpermana8886@gmail.com" }]
+dependencies = []
+
+[project.scripts]
+nosroute = "nosroute.cli:main"
+nosroute-mcp = "nosroute.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

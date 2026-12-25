@@ -1,0 +1,32 @@
+{
+  "version": "0.1",
+  "type": "container",
+  "meta": {
+    "trigger": "cli",
+    "system_requirements": {
+      "required_vram": 24
+    }
+  },
+  "ops": [
+    {
+      "id": "vllm",
+      "type": "container/run",
+      "args": {
+        "image": "docker.io/vllm/vllm-openai:latest",
+        "gpu": true,
+        "expose": 8000,
+        "shm_size": "8g",
+        "cmd": [
+          "--model",
+          "Qwen/Qwen2.5-14B-Instruct",
+          "--host",
+          "0.0.0.0",
+          "--port",
+          "8000",
+          "--gpu-memory-utilization",
+          "0.92"
+        ]
+      }
+    }
+  ]
+}
